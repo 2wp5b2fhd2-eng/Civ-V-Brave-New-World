@@ -320,7 +320,7 @@
 				],
 				"uniques": [
 					// TODO: +2 Gold for trade routes with City-States
-					"[+2 Gold] from each Trade Route <in [in City-State cities] cities>"
+					"[+10]% Gold from Great Merchant trade missions"
 				],
 				"row": 3,
 				"column": 4
@@ -452,7 +452,7 @@
 				"uniques": [
 					"Free [Great Admiral] appears",
 					"[Great Admiral] is earned [+50]% faster",
-					"Comment [[Great Admiral] gains [2] movement]" // @see Units.json
+					"Comment [[Great Admiral] gains [+2] movement]" // @see Units.json
 				],
 				"requires": [
 					"Naval Tradition"
@@ -1037,8 +1037,7 @@
 			{
 				"name": "Double Agents",
 				"uniques": [
-					// TODO: Spies have double the chance to capture an enemy spy attempting to steal a technology.
-					"[-50]% enemy spy effectiveness [in your cities]",
+					"[+100]% counterintelligence effectiveness [in all cities]",
 					"Instantly provides [1] [Level 1 Policy] <hidden from users>",
 					"[-20]% weight to this choice for AI decisions",
 					"[-80]% weight to this choice for AI decisions <when espionage is disabled>",
